@@ -6,7 +6,7 @@
 /*   By: mjeremy <mjeremy@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/09 10:31:33 by mjeremy           #+#    #+#             */
-/*   Updated: 2025/08/16 16:03:53 by mjeremy          ###   ########.fr       */
+/*   Updated: 2025/08/17 09:19:06 by mjeremy          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,9 +46,7 @@ double	str_to_double(char *str)
 	div = 0.1;
 	sign_check(str, &sign, &i);
 	while (ft_isdigit(str[i]))
-	{
 		nb = (nb * 10.0) + (str[i++] - '0');
-	}
 	if (str[i] == '.')
 	{
 		i++;
